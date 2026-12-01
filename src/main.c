@@ -18,6 +18,7 @@ static void game_loop(GameState *gs)
             check_collisions(gs);
             update_skill_cooldowns(gs);
             gs->frame++;
+            if (gs->frame % 900 == 0) gs->level++;
         }
 
         render(gs);

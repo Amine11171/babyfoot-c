@@ -53,7 +53,7 @@ make clean  # supprime l'exécutable
 - **Terminal en mode brut** avec `termios` et lecture non bloquante du clavier : le jeu continue sans attendre l'appui sur une touche
 - **Affichage** dans une grille de caractères redessinée à chaque image, avec les couleurs ANSI
 - **Physique** : rebonds sur les bords, les raquettes et les obstacles, gestion de plusieurs balles en même temps
-- **IA du boss** : elle repère la balle la plus proche de son but et déplace sa raquette vers elle
+- **IA du boss** : elle repère la balle la plus proche de son but et déplace sa raquette vers elle, et accélère toutes les 30 secondes
 - Compilation avec `-Wall -Wextra`, sans aucun avertissement
 
 ## 🗂️ Structure
